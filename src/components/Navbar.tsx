@@ -1,8 +1,7 @@
 import { useState } from 'react';
-import { Download, Menu, Wallet, X } from 'lucide-react';
+import { Download, Menu, X } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { downloadResume } from '../utils/downloadResume';
-import { shortenAddress, useWeb3Wallet } from '../hooks/useWeb3Wallet';
 
 const NAV_LINKS = [
   { label: 'Home', href: '#home' },
@@ -15,8 +14,6 @@ const NAV_LINKS = [
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { address, networkName, connecting, error, connect, disconnect } =
-    useWeb3Wallet();
 
   const handleNavClick = () => {
     setMobileOpen(false);
@@ -45,27 +42,7 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-2.5 md:flex">
-          <button
-            type="button"
-            onClick={address ? disconnect : connect}
-            disabled={connecting}
-            title={
-              error ??
-              (address
-                ? `Connected (${networkName}) — click to disconnect`
-                : 'Connect Web3 Wallet')
-            }
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-xs font-medium text-amber-700 transition-all hover:bg-amber-500/20 disabled:opacity-60"
-          >
-            <Wallet className="h-3.5 w-3.5" />
-            {connecting
-              ? 'Connecting...'
-              : address
-                ? `${shortenAddress(address)}${networkName ? ` · ${networkName}` : ''}`
-                : 'Connect Wallet'}
-          </button>
-
+        <div className="hidden items-center gap-3 md:flex">
           <button
             type="button"
             onClick={downloadResume}
@@ -104,26 +81,13 @@ export function Navbar() {
             ))}
             <button
               type="button"
-              onClick={address ? disconnect : connect}
-              disabled={connecting}
-              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-700 transition-colors hover:bg-amber-500/20"
-            >
-              <Wallet className="h-4 w-4" />
-              {connecting
-                ? 'Connecting...'
-                : address
-                  ? `${shortenAddress(address)} (Disconnect)`
-                  : 'Connect Web3 Wallet'}
-            </button>
-            <button
-              type="button"
               onClick={() => {
                 downloadResume();
                 setMobileOpen(false);
               }}
-              className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-stone-200 bg-stone-100 px-4 py-2.5 text-sm font-medium text-stone-900 transition-colors hover:bg-amber-500/10"
+              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-700 transition-colors hover:bg-amber-500/20"
             >
-              <Download className="h-4 w-4 text-amber-600" />
+              <Download className="h-4 w-4" />
               Download Resume
             </button>
           </nav>
