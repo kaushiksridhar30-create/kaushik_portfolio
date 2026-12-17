@@ -20,11 +20,11 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/8 bg-[#0C0A09]/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-stone-200 bg-[#FAF7F2]/80 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <a
           href="#home"
-          className="font-mono text-sm font-semibold tracking-wider text-white transition-colors hover:text-amber-400"
+          className="font-mono text-sm font-semibold tracking-wider text-stone-900 transition-colors hover:text-amber-600"
         >
           {PERSONAL_INFO.brandLogo}
         </a>
@@ -35,7 +35,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-zinc-400 transition-colors hover:text-white"
+              className="text-sm text-stone-600 transition-colors hover:text-stone-900"
             >
               {link.label}
             </a>
@@ -46,9 +46,9 @@ export function Navbar() {
           <button
             type="button"
             onClick={downloadResume}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3.5 py-2 text-xs font-medium text-zinc-100 transition-all hover:border-amber-500/40 hover:bg-amber-500/10 hover:text-white"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-stone-200 bg-stone-100 px-3.5 py-2 text-xs font-medium text-stone-900 transition-all hover:border-amber-500/40 hover:bg-amber-500/10 hover:text-stone-900"
           >
-            <Download className="h-3.5 w-3.5 text-amber-400" />
+            <Download className="h-3.5 w-3.5 text-amber-600" />
             Resume
           </button>
         </div>
@@ -57,7 +57,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg border border-white/10 bg-white/5 p-2 text-zinc-300 transition-colors hover:text-white md:hidden"
+          className="inline-flex items-center justify-center rounded-lg border border-stone-200 bg-stone-100 p-2 text-stone-700 transition-colors hover:text-stone-900 md:hidden"
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={mobileOpen}
         >
@@ -67,14 +67,14 @@ export function Navbar() {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="border-t border-white/8 bg-[#0C0A09]/95 px-4 py-4 backdrop-blur-xl md:hidden">
+        <div className="border-t border-stone-200 bg-[#FAF7F2]/95 px-4 py-4 backdrop-blur-xl md:hidden">
           <nav className="flex flex-col gap-3" aria-label="Mobile Navigation">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={handleNavClick}
-                className="rounded-lg px-3 py-2 text-sm text-zinc-300 transition-colors hover:bg-white/5 hover:text-white"
+                className="rounded-lg px-3 py-2 text-sm text-stone-700 transition-colors hover:bg-stone-100 hover:text-stone-900"
               >
                 {link.label}
               </a>
@@ -85,7 +85,7 @@ export function Navbar() {
                 downloadResume();
                 setMobileOpen(false);
               }}
-              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-300 transition-colors hover:bg-amber-500/20"
+              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-700 transition-colors hover:bg-amber-500/20"
             >
               <Download className="h-4 w-4" />
               Download Resume

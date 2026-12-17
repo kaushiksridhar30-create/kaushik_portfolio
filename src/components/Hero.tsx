@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-white/6 py-20 sm:py-28 lg:py-32"
+      className="relative overflow-hidden border-b border-stone-200/80 py-20 sm:py-28 lg:py-32"
     >
       {/* Subtle ambient background gradients */}
       <div
@@ -18,17 +18,17 @@ export function Hero() {
         {/* Left Column */}
         <div className="animate-fade-up lg:col-span-7">
           <div className="mb-6 flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
+            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-700">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
               {PERSONAL_INFO.availability}
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-400">
-              <MapPin className="h-3.5 w-3.5 text-amber-400" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs text-stone-600">
+              <MapPin className="h-3.5 w-3.5 text-amber-600" />
               {PERSONAL_INFO.location}
             </span>
           </div>
 
-          <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+          <h1 className="text-3xl font-semibold tracking-tight text-stone-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
             Building Intelligent Systems at the Intersection of{' '}
             <span className="bg-gradient-to-r from-amber-400 via-orange-400 to-rose-300 bg-clip-text text-transparent">
               IoT, Software &amp; AI
@@ -36,7 +36,7 @@ export function Hero() {
             .
           </h1>
 
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-stone-600 sm:text-lg">
             {PERSONAL_INFO.heroSubheading}
           </p>
 
@@ -51,7 +51,7 @@ export function Hero() {
 
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/12 bg-white/5 px-5 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-white/25 hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-lg border border-stone-300 bg-stone-100 px-5 py-2.5 text-sm font-medium text-stone-800 transition-colors hover:border-white/25 hover:bg-white/10"
             >
               Contact Me
             </a>
@@ -62,7 +62,7 @@ export function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Kaushik S GitHub"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-zinc-400 transition-colors hover:border-amber-500/40 hover:text-white"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-stone-200 bg-stone-100 text-stone-600 transition-colors hover:border-amber-500/40 hover:text-stone-900"
               >
                 <GithubIcon className="h-4 w-4" />
               </a>
@@ -71,14 +71,14 @@ export function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Kaushik S LinkedIn"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-zinc-400 transition-colors hover:border-amber-500/40 hover:text-white"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-stone-200 bg-stone-100 text-stone-600 transition-colors hover:border-amber-500/40 hover:text-stone-900"
               >
                 <LinkedinIcon className="h-4 w-4" />
               </a>
               <a
                 href={`mailto:${PERSONAL_INFO.email}`}
                 aria-label="Email Kaushik S"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-zinc-400 transition-colors hover:border-amber-500/40 hover:text-white"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-stone-200 bg-stone-100 text-stone-600 transition-colors hover:border-amber-500/40 hover:text-stone-900"
               >
                 <Mail className="h-4 w-4" />
               </a>
@@ -89,19 +89,19 @@ export function Hero() {
         {/* Right Column: Profile & Developer Console Visual */}
         <div className="lg:col-span-5">
           <div className="glass-panel relative overflow-hidden rounded-2xl p-5 shadow-2xl shadow-black/50">
-            <div className="mb-4 flex items-center justify-between border-b border-white/8 pb-3">
+            <div className="mb-4 flex items-center justify-between border-b border-stone-200 pb-3">
               <div className="flex items-center gap-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
                 <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
                 <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
               </div>
-              <div className="flex items-center gap-1.5 font-mono text-[11px] text-zinc-400">
-                <Terminal className="h-3.5 w-3.5 text-amber-400" />
+              <div className="flex items-center gap-1.5 font-mono text-[11px] text-stone-600">
+                <Terminal className="h-3.5 w-3.5 text-amber-600" />
                 kaushik@iot-dev:~
               </div>
             </div>
 
-            <div className="mb-4 flex items-center gap-4 rounded-xl border border-white/8 bg-black/30 p-3">
+            <div className="mb-4 flex items-center gap-4 rounded-xl border border-stone-200 bg-stone-100/70 p-3">
               <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-amber-500/40 bg-zinc-900 shadow-md shadow-amber-500/10">
                 <img
                   src="/profile.png"
@@ -110,13 +110,13 @@ export function Hero() {
                 />
               </div>
               <div className="min-w-0">
-                <p className="truncate text-sm font-semibold text-white">
+                <p className="truncate text-sm font-semibold text-stone-900">
                   {PERSONAL_INFO.name}
                 </p>
-                <p className="truncate text-xs text-amber-400">
+                <p className="truncate text-xs text-amber-600">
                   BCA (IoT) · Kristu Jayanti University
                 </p>
-                <p className="mt-0.5 truncate font-mono text-[11px] text-zinc-400">
+                <p className="mt-0.5 truncate font-mono text-[11px] text-stone-600">
                   {PERSONAL_INFO.location}
                 </p>
               </div>
@@ -124,37 +124,37 @@ export function Hero() {
 
             <div className="space-y-3 font-mono text-xs leading-relaxed">
               <div>
-                <span className="text-amber-400">$</span>{' '}
-                <span className="text-zinc-200">cat profile.json</span>
+                <span className="text-amber-600">$</span>{' '}
+                <span className="text-stone-800">cat profile.json</span>
               </div>
-              <div className="rounded-xl border border-white/6 bg-black/40 p-3.5 text-zinc-300">
+              <div className="rounded-xl border border-stone-200/80 bg-stone-100/80 p-3.5 text-stone-700">
                 <p>
-                  <span className="text-orange-400">"name"</span>:{' '}
-                  <span className="text-emerald-300">"Kaushik S"</span>,
+                  <span className="text-orange-600">"name"</span>:{' '}
+                  <span className="text-emerald-700">"Kaushik S"</span>,
                 </p>
                 <p>
-                  <span className="text-orange-400">"degree"</span>:{' '}
-                  <span className="text-emerald-300">"BCA (IoT)"</span>,
+                  <span className="text-orange-600">"degree"</span>:{' '}
+                  <span className="text-emerald-700">"BCA (IoT)"</span>,
                 </p>
                 <p>
-                  <span className="text-orange-400">"focus"</span>: [
-                  <span className="text-amber-300">"ESP32"</span>,{' '}
-                  <span className="text-amber-300">"Python"</span>,{' '}
-                  <span className="text-amber-300">"React"</span>,{' '}
-                  <span className="text-amber-300">"AI/MCP"</span>],
+                  <span className="text-orange-600">"focus"</span>: [
+                  <span className="text-amber-700">"ESP32"</span>,{' '}
+                  <span className="text-amber-700">"Python"</span>,{' '}
+                  <span className="text-amber-700">"React"</span>,{' '}
+                  <span className="text-amber-700">"AI/MCP"</span>],
                 </p>
                 <p>
-                  <span className="text-orange-400">"strengths"</span>:{' '}
-                  <span className="text-emerald-300">"Debugging &amp; Root Cause Analysis"</span>
+                  <span className="text-orange-600">"strengths"</span>:{' '}
+                  <span className="text-emerald-700">"Debugging &amp; Root Cause Analysis"</span>
                 </p>
               </div>
 
               <div className="flex items-center justify-between rounded-xl border border-amber-500/20 bg-amber-500/5 px-3.5 py-2.5">
-                <div className="flex items-center gap-2 text-amber-300">
+                <div className="flex items-center gap-2 text-amber-700">
                   <Cpu className="h-4 w-4" />
                   <span>Hardware ↔ Software Bridge</span>
                 </div>
-                <span className="rounded bg-amber-500/20 px-2 py-0.5 text-[10px] text-amber-300">
+                <span className="rounded bg-amber-500/20 px-2 py-0.5 text-[10px] text-amber-700">
                   ACTIVE
                 </span>
               </div>

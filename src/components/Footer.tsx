@@ -6,13 +6,13 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/8 bg-[#0C0A09] py-10">
+    <footer className="border-t border-stone-200 bg-[#FAF7F2] py-10">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8">
         <div className="text-center sm:text-left">
-          <p className="font-mono text-sm font-semibold tracking-wider text-white">
+          <p className="font-mono text-sm font-semibold tracking-wider text-stone-900">
             KAUSHIK S
           </p>
-          <p className="mt-1 text-xs text-zinc-400">{PERSONAL_INFO.tagline}</p>
+          <p className="mt-1 text-xs text-stone-600">{PERSONAL_INFO.tagline}</p>
         </div>
 
         <div className="flex items-center gap-3">
@@ -21,7 +21,7 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-zinc-400 transition-colors hover:border-amber-500/40 hover:text-white"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-stone-200 bg-stone-100 text-stone-600 transition-colors hover:border-amber-500/40 hover:text-stone-900"
           >
             <GithubIcon className="h-4 w-4" />
           </a>
@@ -30,20 +30,20 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-zinc-400 transition-colors hover:border-amber-500/40 hover:text-white"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-stone-200 bg-stone-100 text-stone-600 transition-colors hover:border-amber-500/40 hover:text-stone-900"
           >
             <LinkedinIcon className="h-4 w-4" />
           </a>
           <a
             href={`mailto:${PERSONAL_INFO.email}`}
             aria-label="Email"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-zinc-400 transition-colors hover:border-amber-500/40 hover:text-white"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-stone-200 bg-stone-100 text-stone-600 transition-colors hover:border-amber-500/40 hover:text-stone-900"
           >
             <Mail className="h-4 w-4" />
           </a>
         </div>
 
-        <p className="text-xs text-zinc-500">
+        <p className="text-xs text-stone-500">
           &copy; {currentYear} {PERSONAL_INFO.name}. All rights reserved.
         </p>
       </div>
