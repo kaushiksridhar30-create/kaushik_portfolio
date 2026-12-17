@@ -122,6 +122,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Tap-Powered Energy Harvesting',
     category: 'IoT & Hardware',
     technologies: ['ESP32', 'Arduino Nano', 'Piezo Discs', 'I2C LCD', 'Web Dashboard'],
+    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
     description:
       'Built an energy-harvesting system using 12 piezo discs, a bridge rectifier stage, supercapacitor, LED indicators, and an I2C LCD readout. Validated a single rectifier stage before scaling to the complete array.',
     highlights: [
@@ -135,6 +136,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Voice-First Riding Companion',
     category: 'AI & Voice',
     technologies: ['Python', 'REST API', 'Gnani APIs', 'Docker'],
+    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
     description:
       'Built a multilingual voice-first riding companion supporting Kannada, Hindi, English, and Hinglish with speech-to-text, text-to-speech, and safety telemetry.',
     highlights: [
@@ -149,6 +151,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Campus Event & Check-In System',
     category: 'Full-Stack Web',
     technologies: ['Next.js 14', 'TypeScript', 'REST API'],
+    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
     description:
       'Developed a campus tech event platform supporting event browsing, QR-based registration confirmations, and organizer check-ins.',
     highlights: [
@@ -162,6 +165,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Alexa+ Track',
     category: 'AI & Voice',
     technologies: ['Python', 'MCP Server', 'Web Demo'],
+    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
     description:
       'Developed a Python MCP server containing five tools for crop disease diagnosis, irrigation advice using live weather, mandi prices, crop calendars, and leaf-image analysis.',
     highlights: [
@@ -175,6 +179,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Automated Presence & Ambient Control',
     category: 'IoT & Hardware',
     technologies: ['ESP32', 'PIR Sensor', 'LDR Module'],
+    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
     description:
       'Developed an automated lighting system using presence detection and ambient light readings.',
     highlights: [
