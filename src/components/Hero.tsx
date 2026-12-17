@@ -101,24 +101,26 @@ export function Hero() {
               </div>
             </div>
 
-            <div className="mb-4 flex items-center gap-4 rounded-xl border border-stone-200 bg-stone-100/70 p-3">
-              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-amber-500/40 bg-zinc-900 shadow-md shadow-amber-500/10">
+            <div className="mb-4 overflow-hidden rounded-xl border border-stone-200 bg-stone-100">
+              <div className="relative aspect-[4/5] w-full overflow-hidden bg-stone-200 sm:aspect-[4/4]">
                 <img
                   src="/profile.png"
                   alt="Kaushik S"
                   className="h-full w-full object-cover object-top"
                 />
               </div>
-              <div className="min-w-0">
-                <p className="truncate text-sm font-semibold text-stone-900">
-                  {PERSONAL_INFO.name}
-                </p>
-                <p className="truncate text-xs text-amber-600">
-                  BCA (IoT) · Kristu Jayanti University
-                </p>
-                <p className="mt-0.5 truncate font-mono text-[11px] text-stone-600">
+              <div className="flex items-center justify-between gap-3 border-t border-stone-200 bg-white/80 px-4 py-3">
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-semibold text-stone-900">
+                    {PERSONAL_INFO.name}
+                  </p>
+                  <p className="truncate text-xs text-amber-600">
+                    BCA (IoT) · Kristu Jayanti University
+                  </p>
+                </div>
+                <span className="shrink-0 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 font-mono text-[11px] text-amber-700">
                   {PERSONAL_INFO.location}
-                </p>
+                </span>
               </div>
             </div>
 
