@@ -136,7 +136,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Voice-First Riding Companion',
     category: 'AI & Voice',
     technologies: ['Python', 'REST API', 'Gnani APIs', 'Docker'],
-    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
+    githubUrl: 'https://github.com/kaushiksridhar30-create/BIKEBUDDY',
     description:
       'Built a multilingual voice-first riding companion supporting Kannada, Hindi, English, and Hinglish with speech-to-text, text-to-speech, and safety telemetry.',
     highlights: [
@@ -151,7 +151,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Campus Event & Check-In System',
     category: 'Full-Stack Web',
     technologies: ['Next.js 14', 'TypeScript', 'REST API'],
-    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
+    githubUrl: 'https://github.com/kaushiksridhar30-create/Event_Management_app',
     description:
       'Developed a campus tech event platform supporting event browsing, QR-based registration confirmations, and organizer check-ins.',
     highlights: [
@@ -165,7 +165,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Alexa+ Track',
     category: 'AI & Voice',
     technologies: ['Python', 'MCP Server', 'Web Demo'],
-    githubUrl: 'https://github.com/kaushiksridhar30-create?tab=repositories',
+    githubUrl: 'https://github.com/kaushiksridhar30-create/Farmhelper_with_alexa',
     description:
       'Developed a Python MCP server containing five tools for crop disease diagnosis, irrigation advice using live weather, mandi prices, crop calendars, and leaf-image analysis.',
     highlights: [
