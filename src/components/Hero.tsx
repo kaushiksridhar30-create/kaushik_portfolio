@@ -86,7 +86,7 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Right Column: Developer-themed System Console Visual */}
+        {/* Right Column: Profile & Developer Console Visual */}
         <div className="lg:col-span-5">
           <div className="glass-panel relative overflow-hidden rounded-2xl p-5 shadow-2xl shadow-black/50">
             <div className="mb-4 flex items-center justify-between border-b border-white/8 pb-3">
@@ -98,6 +98,27 @@ export function Hero() {
               <div className="flex items-center gap-1.5 font-mono text-[11px] text-zinc-400">
                 <Terminal className="h-3.5 w-3.5 text-blue-400" />
                 kaushik@iot-dev:~
+              </div>
+            </div>
+
+            <div className="mb-4 flex items-center gap-4 rounded-xl border border-white/8 bg-black/30 p-3">
+              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-blue-500/40 bg-zinc-900 shadow-md shadow-blue-500/10">
+                <img
+                  src="/profile.png"
+                  alt="Kaushik S"
+                  className="h-full w-full object-cover object-top"
+                />
+              </div>
+              <div className="min-w-0">
+                <p className="truncate text-sm font-semibold text-white">
+                  {PERSONAL_INFO.name}
+                </p>
+                <p className="truncate text-xs text-blue-400">
+                  BCA (IoT) · Kristu Jayanti University
+                </p>
+                <p className="mt-0.5 truncate font-mono text-[11px] text-zinc-400">
+                  {PERSONAL_INFO.location}
+                </p>
               </div>
             </div>
 
