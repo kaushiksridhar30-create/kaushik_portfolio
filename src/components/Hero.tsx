@@ -104,7 +104,7 @@ export function Hero() {
             <div className="mb-4 overflow-hidden rounded-xl border border-stone-200 bg-stone-100">
               <div className="relative aspect-[4/5] w-full overflow-hidden bg-stone-200 sm:aspect-[4/4]">
                 <img
-                  src="/profile.png"
+                  src="/profile.jpg"
                   alt="Kaushik S"
                   className="h-full w-full object-cover object-top"
                 />
