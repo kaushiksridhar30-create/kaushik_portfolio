@@ -2,12 +2,17 @@ import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+const web3FormsKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
 
 export const isSupabaseConfigured = Boolean(
   supabaseUrl &&
     supabaseAnonKey &&
     supabaseUrl.startsWith('http') &&
     supabaseAnonKey.length > 10
+);
+
+export const isWeb3FormsConfigured = Boolean(
+  web3FormsKey && web3FormsKey.trim().length > 10
 );
 
 export const supabase: SupabaseClient | null = isSupabaseConfigured
@@ -23,26 +28,63 @@ export interface ContactSubmission {
 export async function submitContactMessage(
   payload: ContactSubmission
 ): Promise<{ ok: boolean; error?: string }> {
-  if (!supabase) {
+  const trimmed = {
+    name: payload.name.trim(),
+    email: payload.email.trim(),
+    message: payload.message.trim(),
+  };
+
+  if (!supabase && !isWeb3FormsConfigured) {
     return {
       ok: false,
       error:
-        'Supabase is not configured yet. Please use the Email Me button or configure VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY.',
+        'Contact form backend is not configured yet. Please use the Email Me button.',
     };
   }
 
-  const { error } = await supabase.from('contact_messages').insert([
-    {
-      name: payload.name.trim(),
-      email: payload.email.trim(),
-      message: payload.message.trim(),
-    },
-  ]);
+  let anySuccess = false;
+  let lastError = '';
 
-  if (error) {
+  if (supabase) {
+    const { error } = await supabase.from('contact_messages').insert([trimmed]);
+    if (error) {
+      lastError = error.message || 'Failed to save message to Supabase.';
+    } else {
+      anySuccess = true;
+    }
+  }
+
+  if (isWeb3FormsConfigured) {
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: web3FormsKey,
+          name: trimmed.name,
+          email: trimmed.email,
+          message: trimmed.message,
+          subject: `New Portfolio Message from ${trimmed.name}`,
+        }),
+      });
+      const data = (await response.json()) as { success?: boolean; message?: string };
+      if (response.ok && data.success) {
+        anySuccess = true;
+      } else {
+        lastError = data.message || 'Failed to send email via Web3Forms.';
+      }
+    } catch {
+      lastError = 'Network error while sending via Web3Forms.';
+    }
+  }
+
+  if (!anySuccess) {
     return {
       ok: false,
-      error: error.message || 'Failed to send message. Please try again.',
+      error: lastError || 'Failed to send message. Please try again.',
     };
   }
 
