@@ -23,7 +23,7 @@ export function Projects() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+            <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
               Featured Projects
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -46,7 +46,7 @@ export function Projects() {
                   onClick={() => setActiveCategory(category)}
                   className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium transition-all ${
                     isActive
-                      ? 'border border-blue-500/40 bg-blue-500/15 text-blue-300'
+                      ? 'border border-amber-500/40 bg-amber-500/15 text-amber-300'
                       : 'border border-white/10 bg-white/[0.03] text-zinc-400 hover:border-white/20 hover:text-zinc-200'
                   }`}
                 >
@@ -65,7 +65,7 @@ export function Projects() {
             >
               <div>
                 <div className="flex items-center justify-between gap-3">
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-500/25 bg-violet-500/10 px-2.5 py-0.5 font-mono text-[11px] text-violet-300">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-500/25 bg-orange-500/10 px-2.5 py-0.5 font-mono text-[11px] text-orange-300">
                     <Sparkles className="h-3 w-3" />
                     {project.category}
                   </span>
@@ -74,7 +74,7 @@ export function Projects() {
                 <h3 className="mt-4 text-xl font-semibold text-white">
                   {project.title}
                 </h3>
-                <p className="text-sm font-medium text-blue-400">{project.subtitle}</p>
+                <p className="text-sm font-medium text-amber-400">{project.subtitle}</p>
 
                 <p className="mt-3 text-sm leading-relaxed text-zinc-300">
                   {project.description}
@@ -84,7 +84,7 @@ export function Projects() {
                   <ul className="mt-4 space-y-1.5 text-xs text-zinc-400">
                     {project.highlights.map((highlight) => (
                       <li key={highlight} className="flex items-start gap-2">
-                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-blue-400" />
+                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-amber-400" />
                         <span>{highlight}</span>
                       </li>
                     ))}
@@ -122,7 +122,7 @@ export function Projects() {
                         href={project.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-medium text-blue-400 transition-colors hover:text-blue-300"
+                        className="inline-flex items-center gap-1.5 text-xs font-medium text-amber-400 transition-colors hover:text-amber-300"
                       >
                         <ExternalLink className="h-3.5 w-3.5" />
                         Live Demo

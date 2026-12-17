@@ -8,7 +8,7 @@ export function About() {
     <section id="about" className="border-b border-white/6 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+          <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
             About Me
           </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -30,7 +30,7 @@ export function About() {
                 key={item.title}
                 className="glass-panel glass-panel-hover rounded-2xl p-6"
               >
-                <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-blue-500/25 bg-blue-500/10 text-blue-400">
+                <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-amber-500/25 bg-amber-500/10 text-amber-400">
                   <Icon className="h-5 w-5" />
                 </div>
                 <h3 className="text-base font-semibold text-white">{item.title}</h3>

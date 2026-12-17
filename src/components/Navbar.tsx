@@ -20,11 +20,11 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/8 bg-[#09090B]/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-white/8 bg-[#0C0A09]/80 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <a
           href="#home"
-          className="font-mono text-sm font-semibold tracking-wider text-white transition-colors hover:text-blue-400"
+          className="font-mono text-sm font-semibold tracking-wider text-white transition-colors hover:text-amber-400"
         >
           {PERSONAL_INFO.brandLogo}
         </a>
@@ -46,9 +46,9 @@ export function Navbar() {
           <button
             type="button"
             onClick={downloadResume}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3.5 py-2 text-xs font-medium text-zinc-100 transition-all hover:border-blue-500/40 hover:bg-blue-500/10 hover:text-white"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3.5 py-2 text-xs font-medium text-zinc-100 transition-all hover:border-amber-500/40 hover:bg-amber-500/10 hover:text-white"
           >
-            <Download className="h-3.5 w-3.5 text-blue-400" />
+            <Download className="h-3.5 w-3.5 text-amber-400" />
             Resume
           </button>
         </div>
@@ -67,7 +67,7 @@ export function Navbar() {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="border-t border-white/8 bg-[#09090B]/95 px-4 py-4 backdrop-blur-xl md:hidden">
+        <div className="border-t border-white/8 bg-[#0C0A09]/95 px-4 py-4 backdrop-blur-xl md:hidden">
           <nav className="flex flex-col gap-3" aria-label="Mobile Navigation">
             {NAV_LINKS.map((link) => (
               <a
@@ -85,7 +85,7 @@ export function Navbar() {
                 downloadResume();
                 setMobileOpen(false);
               }}
-              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-blue-500/30 bg-blue-500/10 px-4 py-2.5 text-sm font-medium text-blue-300 transition-colors hover:bg-blue-500/20"
+              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-300 transition-colors hover:bg-amber-500/20"
             >
               <Download className="h-4 w-4" />
               Download Resume

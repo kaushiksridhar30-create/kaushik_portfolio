@@ -6,7 +6,7 @@ export function Education() {
     <section id="education" className="border-b border-white/6 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+          <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
             Education
           </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -17,7 +17,7 @@ export function Education() {
         <div className="relative mt-12 space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[19px] before:w-px before:bg-white/10">
           {EDUCATION.map((item) => (
             <div key={item.id} className="relative pl-12">
-              <div className="absolute top-1.5 left-0 flex h-10 w-10 items-center justify-center rounded-full border border-blue-500/30 bg-[#09090B] text-blue-400">
+              <div className="absolute top-1.5 left-0 flex h-10 w-10 items-center justify-center rounded-full border border-amber-500/30 bg-[#0C0A09] text-amber-400">
                 <GraduationCap className="h-4 w-4" />
               </div>
 
@@ -26,7 +26,7 @@ export function Education() {
                   <h3 className="text-lg font-semibold text-white">
                     {item.institution}
                   </h3>
-                  <span className="inline-flex w-fit items-center rounded-full border border-blue-500/25 bg-blue-500/10 px-3 py-0.5 font-mono text-xs text-blue-300">
+                  <span className="inline-flex w-fit items-center rounded-full border border-amber-500/25 bg-amber-500/10 px-3 py-0.5 font-mono text-xs text-amber-300">
                     {item.score}
                   </span>
                 </div>

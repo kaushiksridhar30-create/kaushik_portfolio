@@ -14,7 +14,7 @@ export function ResearchAndCertifications() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Research & Activities */}
           <div className="lg:col-span-7">
-            <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+            <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
               Research &amp; Activities
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -30,7 +30,7 @@ export function ResearchAndCertifications() {
                     className="glass-panel glass-panel-hover rounded-2xl p-5"
                   >
                     <div className="flex items-start gap-4">
-                      <div className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-violet-500/25 bg-violet-500/10 text-violet-400">
+                      <div className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-orange-500/25 bg-orange-500/10 text-orange-400">
                         <Icon className="h-4 w-4" />
                       </div>
                       <div>
@@ -53,7 +53,7 @@ export function ResearchAndCertifications() {
 
           {/* Certifications */}
           <div className="lg:col-span-5">
-            <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+            <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
               Certifications
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -66,7 +66,7 @@ export function ResearchAndCertifications() {
                   key={cert.id}
                   className="glass-panel glass-panel-hover flex items-center gap-3.5 rounded-xl p-4"
                 >
-                  <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-blue-500/25 bg-blue-500/10 text-blue-400">
+                  <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-amber-500/25 bg-amber-500/10 text-amber-400">
                     <Award className="h-4 w-4" />
                   </div>
                   <div>

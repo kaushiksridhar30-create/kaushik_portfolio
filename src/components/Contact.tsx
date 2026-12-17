@@ -53,7 +53,7 @@ export function Contact() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Contact Info */}
           <div className="lg:col-span-5">
-            <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+            <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
               Contact
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -66,12 +66,12 @@ export function Contact() {
 
             <div className="mt-8 space-y-4">
               <div className="glass-panel flex items-center gap-3.5 rounded-xl p-4">
-                <Mail className="h-5 w-5 text-blue-400" />
+                <Mail className="h-5 w-5 text-amber-400" />
                 <div>
                   <p className="text-xs text-zinc-400">Email</p>
                   <a
                     href={`mailto:${PERSONAL_INFO.email}`}
-                    className="text-sm font-medium text-white hover:text-blue-400"
+                    className="text-sm font-medium text-white hover:text-amber-400"
                   >
                     {PERSONAL_INFO.email}
                   </a>
@@ -79,7 +79,7 @@ export function Contact() {
               </div>
 
               <div className="glass-panel flex items-center gap-3.5 rounded-xl p-4">
-                <MapPin className="h-5 w-5 text-violet-400" />
+                <MapPin className="h-5 w-5 text-orange-400" />
                 <div>
                   <p className="text-xs text-zinc-400">Location</p>
                   <p className="text-sm font-medium text-white">
@@ -92,7 +92,7 @@ export function Contact() {
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <a
                 href={`mailto:${PERSONAL_INFO.email}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110"
+                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-amber-600 to-orange-600 px-4 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110"
               >
                 <Mail className="h-4 w-4" />
                 Email Me
@@ -101,16 +101,16 @@ export function Contact() {
                 href={PERSONAL_INFO.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-blue-500/40 hover:text-white"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-amber-500/40 hover:text-white"
               >
-                <LinkedinIcon className="h-4 w-4 text-blue-400" />
+                <LinkedinIcon className="h-4 w-4 text-amber-400" />
                 LinkedIn
               </a>
               <a
                 href={PERSONAL_INFO.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-blue-500/40 hover:text-white"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-amber-500/40 hover:text-white"
               >
                 <GithubIcon className="h-4 w-4" />
                 GitHub
@@ -149,7 +149,7 @@ export function Contact() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your name"
-                    className="w-full rounded-lg border border-white/10 bg-black/40 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-blue-500/60"
+                    className="w-full rounded-lg border border-white/10 bg-black/40 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-amber-500/60"
                   />
                 </div>
 
@@ -167,7 +167,7 @@ export function Contact() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full rounded-lg border border-white/10 bg-black/40 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-blue-500/60"
+                    className="w-full rounded-lg border border-white/10 bg-black/40 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-amber-500/60"
                   />
                 </div>
 
@@ -185,7 +185,7 @@ export function Contact() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="Tell me about your internship role, project, or question..."
-                    className="w-full resize-none rounded-lg border border-white/10 bg-black/40 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-blue-500/60"
+                    className="w-full resize-none rounded-lg border border-white/10 bg-black/40 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-amber-500/60"
                   />
                 </div>
               </div>
@@ -213,7 +213,7 @@ export function Contact() {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-5 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
+                className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-amber-600 to-orange-600 px-5 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === 'loading' ? (
                   <>

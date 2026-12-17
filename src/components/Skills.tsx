@@ -13,7 +13,7 @@ export function Skills() {
     <section id="skills" className="border-b border-white/6 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-blue-400">
+          <p className="font-mono text-xs uppercase tracking-widest text-amber-400">
             Technical Skills
           </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -34,7 +34,7 @@ export function Skills() {
                 className="glass-panel glass-panel-hover rounded-2xl p-6"
               >
                 <div className="flex items-start gap-3.5">
-                  <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-500/25 bg-violet-500/10 text-violet-400">
+                  <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-orange-500/25 bg-orange-500/10 text-orange-400">
                     <Icon className="h-5 w-5" />
                   </div>
                   <div>
@@ -49,7 +49,7 @@ export function Skills() {
                   {category.items.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-lg border border-white/8 bg-white/[0.03] px-3 py-1.5 font-mono text-xs text-zinc-300 transition-colors hover:border-blue-500/35 hover:text-white"
+                      className="rounded-lg border border-white/8 bg-white/[0.03] px-3 py-1.5 font-mono text-xs text-zinc-300 transition-colors hover:border-amber-500/35 hover:text-white"
                     >
                       {skill}
                     </span>
