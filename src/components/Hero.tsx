@@ -11,7 +11,7 @@ export function Hero() {
       {/* Subtle ambient background gradients */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-40 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-gradient-to-r from-amber-600/15 via-orange-600/15 to-rose-500/10 blur-3xl"
+        className="animate-float-slow pointer-events-none absolute -top-40 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-gradient-to-r from-amber-600/15 via-orange-600/15 to-rose-500/10 blur-3xl"
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
@@ -19,7 +19,7 @@ export function Hero() {
         <div className="animate-fade-up lg:col-span-7">
           <div className="mb-6 flex flex-wrap items-center gap-3">
             <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-700">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
               {PERSONAL_INFO.availability}
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs text-stone-600">

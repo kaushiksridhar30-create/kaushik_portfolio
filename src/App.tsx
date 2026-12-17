@@ -7,6 +7,7 @@ import { Education } from './components/Education';
 import { ResearchAndCertifications } from './components/ResearchAndCertifications';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
+import { Reveal } from './components/Reveal';
 
 export function App() {
   return (
@@ -14,12 +15,24 @@ export function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Education />
-        <ResearchAndCertifications />
-        <Contact />
+        <Reveal>
+          <About />
+        </Reveal>
+        <Reveal delayMs={50}>
+          <Skills />
+        </Reveal>
+        <Reveal delayMs={50}>
+          <Projects />
+        </Reveal>
+        <Reveal delayMs={50}>
+          <Education />
+        </Reveal>
+        <Reveal delayMs={50}>
+          <ResearchAndCertifications />
+        </Reveal>
+        <Reveal delayMs={50}>
+          <Contact />
+        </Reveal>
       </main>
       <Footer />
     </div>
