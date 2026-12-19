@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 import { PERSONAL_INFO } from '../data/portfolioData';
-import { isSupabaseConfigured, submitContactMessage } from '../lib/supabase';
+import { isSupabaseConfigured, isWeb3FormsConfigured, submitContactMessage } from '../lib/supabase';
 
 type FormStatus = 'idle' | 'loading' | 'success' | 'error';
 
@@ -127,9 +127,9 @@ export function Contact() {
             >
               <div className="mb-6 flex items-center justify-between">
                 <h3 className="text-lg font-semibold text-stone-900">Send a Message</h3>
-                {!isSupabaseConfigured && (
+                {!isSupabaseConfigured && !isWeb3FormsConfigured && (
                   <span className="rounded-full border border-amber-500/25 bg-amber-500/10 px-2.5 py-0.5 font-mono text-[11px] text-amber-700">
-                    Supabase not configured
+                    Backend not configured
                   </span>
                 )}
               </div>
