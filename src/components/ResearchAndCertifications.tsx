@@ -9,12 +9,12 @@ const ACTIVITY_ICONS = {
 
 export function ResearchAndCertifications() {
   return (
-    <section id="research" className="border-b border-slate-200/80 py-20 sm:py-24">
+    <section id="research" className="border-b border-violet-300/50 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Research & Activities */}
           <div className="lg:col-span-7">
-            <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+            <p className="font-mono text-xs uppercase tracking-widest text-white">
               Research &amp; Activities
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -53,7 +53,7 @@ export function ResearchAndCertifications() {
 
           {/* Certifications */}
           <div className="lg:col-span-5">
-            <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+            <p className="font-mono text-xs uppercase tracking-widest text-white">
               Certifications
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">

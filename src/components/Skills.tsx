@@ -11,16 +11,16 @@ const CATEGORY_ICONS: Record<string, typeof Cpu> = {
 
 export function Skills() {
   return (
-    <section id="skills" className="border-b border-slate-200/80 py-20 sm:py-24">
+    <section id="skills" className="border-b border-violet-300/50 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+          <p className="font-mono text-xs uppercase tracking-widest text-white">
             Technical Skills
           </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
             Tools, Languages &amp; Hardware Stack
           </h2>
-          <p className="mt-3 text-sm text-slate-600 sm:text-base">
+          <p className="mt-3 text-sm text-slate-900 sm:text-base">
             Core technologies I use across embedded systems, full-stack development,
             and systematic hardware/software debugging.
           </p>

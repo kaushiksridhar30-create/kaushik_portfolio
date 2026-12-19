@@ -3,10 +3,10 @@ import { EDUCATION } from '../data/portfolioData';
 
 export function Education() {
   return (
-    <section id="education" className="border-b border-slate-200/80 py-20 sm:py-24">
+    <section id="education" className="border-b border-violet-300/50 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+          <p className="font-mono text-xs uppercase tracking-widest text-white">
             Education
           </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -17,7 +17,7 @@ export function Education() {
         <div className="relative mt-12 space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[19px] before:w-px before:bg-slate-200">
           {EDUCATION.map((item) => (
             <div key={item.id} className="relative pl-12">
-              <div className="absolute top-1.5 left-0 flex h-10 w-10 items-center justify-center rounded-full border border-violet-500/30 bg-[#F4F1FA] text-violet-600">
+              <div className="absolute top-1.5 left-0 flex h-10 w-10 items-center justify-center rounded-full border border-violet-500/30 bg-white/80 text-violet-600">
                 <GraduationCap className="h-4 w-4" />
               </div>
 

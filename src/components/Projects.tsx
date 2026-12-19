@@ -20,17 +20,17 @@ export function Projects() {
       : PROJECTS.filter((project) => project.category === activeCategory);
 
   return (
-    <section id="projects" className="border-b border-slate-200/80 py-20 sm:py-24">
+    <section id="projects" className="border-b border-violet-300/50 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+            <p className="font-mono text-xs uppercase tracking-widest text-white">
               Featured Projects
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
               Selected Engineering Work
             </h2>
-            <p className="mt-3 text-sm text-slate-600 sm:text-base">
+            <p className="mt-3 text-sm text-slate-900 sm:text-base">
               Practical systems spanning energy harvesting, multilingual voice AI,
               campus web platforms, and automated sensor control.
             </p>

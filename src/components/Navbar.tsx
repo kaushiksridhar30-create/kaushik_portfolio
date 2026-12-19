@@ -20,7 +20,7 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-violet-200/40 bg-[#F4F1FA]/75 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-violet-300/50 bg-[#9178E5]/75 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <a
           href="#home"
@@ -76,7 +76,7 @@ export function Navbar() {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="border-t border-slate-200 bg-[#F4F1FA]/95 px-4 py-4 backdrop-blur-xl md:hidden">
+        <div className="border-t border-violet-300/50 bg-[#9178E5]/95 px-4 py-4 backdrop-blur-xl md:hidden">
           <nav className="flex flex-col gap-3" aria-label="Mobile Navigation">
             {NAV_LINKS.map((link) => (
               <a

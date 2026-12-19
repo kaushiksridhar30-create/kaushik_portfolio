@@ -7,23 +7,23 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-violet-200/60 bg-[#F4F1FA] py-20 text-slate-900 sm:py-28 lg:py-32"
+      className="relative overflow-hidden border-b border-violet-300/50 bg-[#9178E5] py-20 text-slate-900 sm:py-28 lg:py-32"
     >
       {/* Atmospheric magenta & violet radial glows */}
       <div
         aria-hidden="true"
-        className="animate-float-slow pointer-events-none absolute -top-32 left-1/2 h-[460px] w-[760px] -translate-x-1/2 rounded-full bg-gradient-to-r from-fuchsia-300/25 via-violet-300/20 to-indigo-300/15 blur-3xl"
+        className="animate-float-slow pointer-events-none absolute -top-32 left-1/2 h-[460px] w-[760px] -translate-x-1/2 rounded-full bg-gradient-to-r from-fuchsia-300/15 via-violet-300/15 to-indigo-300/10 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-fuchsia-300/20 blur-3xl"
+        className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-fuchsia-300/15 blur-3xl"
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         {/* Left Column */}
         <div className="animate-fade-up lg:col-span-7">
           <div className="mb-6 flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-700 backdrop-blur-md">
+            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-white/80 px-3 py-1 text-xs font-medium text-emerald-700 backdrop-blur-md">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" />
               {PERSONAL_INFO.availability}
             </span>
@@ -41,7 +41,7 @@ export function Hero() {
             .
           </h1>
 
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-900 sm:text-lg">
             {PERSONAL_INFO.heroSubheading}
           </p>
 

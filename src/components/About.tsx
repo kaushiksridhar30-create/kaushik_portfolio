@@ -6,16 +6,16 @@ const ICONS = [Cpu, Code2, Wrench];
 
 export function About() {
   return (
-    <section id="about" className="border-b border-slate-200/80 py-20 sm:py-24">
+    <section id="about" className="border-b border-violet-300/50 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+          <p className="font-mono text-xs uppercase tracking-widest text-white">
             About Me
           </p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
             Combining Physical Hardware with Intelligent Software
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-slate-600">
+          <p className="mt-4 text-base leading-relaxed text-slate-900">
             {PERSONAL_INFO.summary} I enjoy developing projects that combine physical
             hardware with software applications—taking ideas from breadboard prototypes
             and sensor calibration all the way to clean APIs, web dashboards, and AI

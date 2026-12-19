@@ -53,13 +53,13 @@ export function Contact() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Contact Info */}
           <div className="lg:col-span-5">
-            <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
+            <p className="font-mono text-xs uppercase tracking-widest text-white">
               Contact
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
               Let&apos;s Connect
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-slate-900 sm:text-base">
               I&apos;m currently looking for internship opportunities in IoT, software
               development, AI, and technical testing/QA. Feel free to reach out!
             </p>
