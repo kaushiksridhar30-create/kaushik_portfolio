@@ -14,7 +14,7 @@ export function Education() {
           </h2>
         </div>
 
-        <div className="relative mt-12 space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[19px] before:w-px before:bg-white/10">
+        <div className="relative mt-12 space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[19px] before:w-px before:bg-slate-200">
           {EDUCATION.map((item) => (
             <div key={item.id} className="relative pl-12">
               <div className="absolute top-1.5 left-0 flex h-10 w-10 items-center justify-center rounded-full border border-violet-500/30 bg-[#F4F1FA] text-violet-600">

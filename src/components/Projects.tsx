@@ -48,7 +48,7 @@ export function Projects() {
                   className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-medium transition-all ${
                     isActive
                       ? 'border border-violet-500/40 bg-violet-500/15 text-violet-700'
-                      : 'border border-slate-200 bg-slate-100/80 text-slate-600 hover:border-white/20 hover:text-slate-800'
+                      : 'border border-slate-200 bg-slate-100/80 text-slate-600 hover:border-violet-300/60 hover:text-slate-800'
                   }`}
                 >
                   {category}
