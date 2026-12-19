@@ -65,7 +65,9 @@ export async function submitContactMessage(
         body: JSON.stringify({
           access_key: web3FormsKey,
           name: trimmed.name,
+          from_name: trimmed.name,
           email: trimmed.email,
+          replyto: trimmed.email,
           message: trimmed.message,
           subject: `New Portfolio Message from ${trimmed.name}`,
         }),
