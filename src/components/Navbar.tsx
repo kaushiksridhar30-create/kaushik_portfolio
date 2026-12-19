@@ -20,8 +20,8 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-[#F4F1FA]/80 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-violet-200/40 bg-[#F4F1FA]/75 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <a
           href="#home"
           className="font-mono text-sm font-semibold tracking-wider text-slate-900 transition-colors hover:text-violet-600"
@@ -29,28 +29,37 @@ export function Navbar() {
           {PERSONAL_INFO.brandLogo}
         </a>
 
-        {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary Navigation">
+        {/* Desktop Floating Glass Pill Navigation */}
+        <nav
+          className="hidden items-center gap-6 rounded-full border border-violet-300/40 bg-white/60 px-6 py-2 shadow-sm shadow-violet-500/5 backdrop-blur-md md:flex"
+          aria-label="Primary Navigation"
+        >
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-slate-600 transition-colors hover:text-slate-900"
+              className="text-xs font-medium text-slate-700 transition-colors hover:text-violet-700"
             >
               {link.label}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-2.5 md:flex">
           <button
             type="button"
             onClick={downloadResume}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-slate-200 bg-slate-100 px-3.5 py-2 text-xs font-medium text-slate-900 transition-all hover:border-violet-500/40 hover:bg-violet-500/10 hover:text-slate-900"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-violet-300/50 bg-white/70 px-4 py-2 text-xs font-medium text-slate-800 shadow-sm transition-all hover:border-violet-500/50 hover:bg-white"
           >
             <Download className="h-3.5 w-3.5 text-violet-600" />
             Resume
           </button>
+          <a
+            href="#contact"
+            className="inline-flex items-center rounded-full bg-slate-900 px-4 py-2 text-xs font-medium text-white shadow-sm transition-all hover:bg-violet-700"
+          >
+            Let&apos;s Talk
+          </a>
         </div>
 
         {/* Mobile Menu Button */}

@@ -1,4 +1,4 @@
-import { ArrowRight, Cpu, Mail, MapPin, Terminal } from 'lucide-react';
+import { ArrowDown, ArrowRight, Cpu, Mail, MapPin, Terminal } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { TiltCard } from './TiltCard';
@@ -7,44 +7,48 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-slate-200/80 py-20 sm:py-28 lg:py-32"
+      className="relative overflow-hidden border-b border-violet-300/30 bg-gradient-to-br from-[#9D8DF1] via-[#5B45B0] to-[#23144D] py-20 text-white sm:py-28 lg:py-32"
     >
-      {/* Subtle ambient background gradients */}
+      {/* Atmospheric magenta & violet radial glows */}
       <div
         aria-hidden="true"
-        className="animate-float-slow pointer-events-none absolute -top-40 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-gradient-to-r from-violet-600/15 via-fuchsia-600/15 to-pink-500/10 blur-3xl"
+        className="animate-float-slow pointer-events-none absolute -top-32 left-1/2 h-[460px] w-[760px] -translate-x-1/2 rounded-full bg-gradient-to-r from-fuchsia-400/30 via-violet-400/25 to-indigo-400/20 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-fuchsia-500/25 blur-3xl"
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         {/* Left Column */}
         <div className="animate-fade-up lg:col-span-7">
           <div className="mb-6 flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-700">
-              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-300/35 bg-emerald-400/15 px-3 py-1 text-xs font-medium text-emerald-100 backdrop-blur-md">
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-300" />
               {PERSONAL_INFO.availability}
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-100 px-3 py-1 text-xs text-slate-600">
-              <MapPin className="h-3.5 w-3.5 text-violet-600" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs text-violet-100 backdrop-blur-md">
+              <MapPin className="h-3.5 w-3.5 text-fuchsia-300" />
               {PERSONAL_INFO.location}
             </span>
           </div>
 
-          <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+          <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl lg:text-[3.35rem] lg:leading-[1.1]">
             Building Intelligent Systems at the Intersection of{' '}
-            <span className="bg-gradient-to-r from-violet-400 via-fuchsia-400 to-pink-300 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-fuchsia-200 via-white to-violet-200 bg-clip-text text-transparent">
               IoT, Software &amp; AI
             </span>
             .
           </h1>
 
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-violet-100/90 sm:text-lg">
             {PERSONAL_INFO.heroSubheading}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-violet-600 to-fuchsia-600 px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-violet-600/20 transition-all hover:brightness-110"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#6D5DF6] px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-indigo-950/30 transition-all hover:bg-[#7D6FF8]"
             >
               View Projects
               <ArrowRight className="h-4 w-4" />
@@ -52,7 +56,7 @@ export function Hero() {
 
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-100 px-5 py-2.5 text-sm font-medium text-slate-800 transition-colors hover:border-white/25 hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur-md transition-colors hover:bg-white/20"
             >
               Contact Me
             </a>
@@ -63,7 +67,7 @@ export function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Kaushik S GitHub"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-slate-100 text-slate-600 transition-colors hover:border-violet-500/40 hover:text-slate-900"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/20 bg-white/10 text-white/90 backdrop-blur-md transition-colors hover:bg-white/20 hover:text-white"
               >
                 <GithubIcon className="h-4 w-4" />
               </a>
@@ -72,14 +76,14 @@ export function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Kaushik S LinkedIn"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-slate-100 text-slate-600 transition-colors hover:border-violet-500/40 hover:text-slate-900"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/20 bg-white/10 text-white/90 backdrop-blur-md transition-colors hover:bg-white/20 hover:text-white"
               >
                 <LinkedinIcon className="h-4 w-4" />
               </a>
               <a
                 href={`mailto:${PERSONAL_INFO.email}`}
                 aria-label="Email Kaushik S"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-slate-100 text-slate-600 transition-colors hover:border-violet-500/40 hover:text-slate-900"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/20 bg-white/10 text-white/90 backdrop-blur-md transition-colors hover:bg-white/20 hover:text-white"
               >
                 <Mail className="h-4 w-4" />
               </a>
@@ -169,6 +173,19 @@ export function Hero() {
           </TiltCard>
         </div>
       </div>
+
+      {/* Bottom-right "Scroll down & discover" frosted badge */}
+      <a
+        href="#about"
+        className="mt-8 mr-6 ml-auto hidden w-fit items-center gap-3 rounded-xl border border-white/25 bg-indigo-500/40 px-4 py-3 text-xs font-medium text-white shadow-lg backdrop-blur-md transition-all hover:bg-indigo-500/55 sm:flex lg:mr-12"
+      >
+        <span>
+          Scroll down
+          <br />
+          &amp; discover
+        </span>
+        <ArrowDown className="h-4 w-4 animate-bounce" />
+      </a>
     </section>
   );
 }
