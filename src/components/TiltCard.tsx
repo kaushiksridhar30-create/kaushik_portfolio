@@ -46,7 +46,7 @@ export function TiltCard({ children, className = '', maxTilt = 7 }: TiltCardProp
         className="pointer-events-none absolute inset-0 rounded-[inherit] transition-opacity duration-300"
         style={{
           opacity: glare.opacity,
-          background: `radial-gradient(circle at ${glare.x}% ${glare.y}%, rgba(234, 88, 12, 0.28), transparent 60%)`,
+          background: `radial-gradient(circle at ${glare.x}% ${glare.y}%, rgba(139, 92, 246, 0.26), transparent 60%)`,
         }}
       />
     </div>

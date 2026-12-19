@@ -20,11 +20,11 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-stone-200 bg-[#FAF7F2]/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-slate-200 bg-[#F4F1FA]/80 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <a
           href="#home"
-          className="font-mono text-sm font-semibold tracking-wider text-stone-900 transition-colors hover:text-amber-600"
+          className="font-mono text-sm font-semibold tracking-wider text-slate-900 transition-colors hover:text-violet-600"
         >
           {PERSONAL_INFO.brandLogo}
         </a>
@@ -35,7 +35,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-stone-600 transition-colors hover:text-stone-900"
+              className="text-sm text-slate-600 transition-colors hover:text-slate-900"
             >
               {link.label}
             </a>
@@ -46,9 +46,9 @@ export function Navbar() {
           <button
             type="button"
             onClick={downloadResume}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-stone-200 bg-stone-100 px-3.5 py-2 text-xs font-medium text-stone-900 transition-all hover:border-amber-500/40 hover:bg-amber-500/10 hover:text-stone-900"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-slate-200 bg-slate-100 px-3.5 py-2 text-xs font-medium text-slate-900 transition-all hover:border-violet-500/40 hover:bg-violet-500/10 hover:text-slate-900"
           >
-            <Download className="h-3.5 w-3.5 text-amber-600" />
+            <Download className="h-3.5 w-3.5 text-violet-600" />
             Resume
           </button>
         </div>
@@ -57,7 +57,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg border border-stone-200 bg-stone-100 p-2 text-stone-700 transition-colors hover:text-stone-900 md:hidden"
+          className="inline-flex items-center justify-center rounded-lg border border-slate-200 bg-slate-100 p-2 text-slate-700 transition-colors hover:text-slate-900 md:hidden"
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={mobileOpen}
         >
@@ -67,14 +67,14 @@ export function Navbar() {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="border-t border-stone-200 bg-[#FAF7F2]/95 px-4 py-4 backdrop-blur-xl md:hidden">
+        <div className="border-t border-slate-200 bg-[#F4F1FA]/95 px-4 py-4 backdrop-blur-xl md:hidden">
           <nav className="flex flex-col gap-3" aria-label="Mobile Navigation">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={handleNavClick}
-                className="rounded-lg px-3 py-2 text-sm text-stone-700 transition-colors hover:bg-stone-100 hover:text-stone-900"
+                className="rounded-lg px-3 py-2 text-sm text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
               >
                 {link.label}
               </a>
@@ -85,7 +85,7 @@ export function Navbar() {
                 downloadResume();
                 setMobileOpen(false);
               }}
-              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-700 transition-colors hover:bg-amber-500/20"
+              className="mt-2 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-violet-500/30 bg-violet-500/10 px-4 py-2.5 text-sm font-medium text-violet-700 transition-colors hover:bg-violet-500/20"
             >
               <Download className="h-4 w-4" />
               Download Resume

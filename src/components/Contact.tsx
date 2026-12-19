@@ -53,25 +53,25 @@ export function Contact() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Contact Info */}
           <div className="lg:col-span-5">
-            <p className="font-mono text-xs uppercase tracking-widest text-amber-600">
+            <p className="font-mono text-xs uppercase tracking-widest text-violet-600">
               Contact
             </p>
-            <h2 className="mt-2 text-2xl font-semibold tracking-tight text-stone-900 sm:text-3xl">
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
               Let&apos;s Connect
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-stone-600 sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
               I&apos;m currently looking for internship opportunities in IoT, software
               development, AI, and technical testing/QA. Feel free to reach out!
             </p>
 
             <div className="mt-8 space-y-4">
               <div className="glass-panel flex items-center gap-3.5 rounded-xl p-4">
-                <Mail className="h-5 w-5 text-amber-600" />
+                <Mail className="h-5 w-5 text-violet-600" />
                 <div>
-                  <p className="text-xs text-stone-600">Email</p>
+                  <p className="text-xs text-slate-600">Email</p>
                   <a
                     href={`mailto:${PERSONAL_INFO.email}`}
-                    className="text-sm font-medium text-stone-900 hover:text-amber-600"
+                    className="text-sm font-medium text-slate-900 hover:text-violet-600"
                   >
                     {PERSONAL_INFO.email}
                   </a>
@@ -79,10 +79,10 @@ export function Contact() {
               </div>
 
               <div className="glass-panel flex items-center gap-3.5 rounded-xl p-4">
-                <MapPin className="h-5 w-5 text-orange-600" />
+                <MapPin className="h-5 w-5 text-fuchsia-600" />
                 <div>
-                  <p className="text-xs text-stone-600">Location</p>
-                  <p className="text-sm font-medium text-stone-900">
+                  <p className="text-xs text-slate-600">Location</p>
+                  <p className="text-sm font-medium text-slate-900">
                     {PERSONAL_INFO.location}
                   </p>
                 </div>
@@ -92,7 +92,7 @@ export function Contact() {
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <a
                 href={`mailto:${PERSONAL_INFO.email}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-amber-600 to-orange-600 px-4 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110"
+                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110"
               >
                 <Mail className="h-4 w-4" />
                 Email Me
@@ -101,16 +101,16 @@ export function Contact() {
                 href={PERSONAL_INFO.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-stone-200 bg-stone-100 px-4 py-2.5 text-sm font-medium text-stone-800 transition-colors hover:border-amber-500/40 hover:text-stone-900"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-100 px-4 py-2.5 text-sm font-medium text-slate-800 transition-colors hover:border-violet-500/40 hover:text-slate-900"
               >
-                <LinkedinIcon className="h-4 w-4 text-amber-600" />
+                <LinkedinIcon className="h-4 w-4 text-violet-600" />
                 LinkedIn
               </a>
               <a
                 href={PERSONAL_INFO.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-stone-200 bg-stone-100 px-4 py-2.5 text-sm font-medium text-stone-800 transition-colors hover:border-amber-500/40 hover:text-stone-900"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-100 px-4 py-2.5 text-sm font-medium text-slate-800 transition-colors hover:border-violet-500/40 hover:text-slate-900"
               >
                 <GithubIcon className="h-4 w-4" />
                 GitHub
@@ -126,9 +126,9 @@ export function Contact() {
               noValidate
             >
               <div className="mb-6 flex items-center justify-between">
-                <h3 className="text-lg font-semibold text-stone-900">Send a Message</h3>
+                <h3 className="text-lg font-semibold text-slate-900">Send a Message</h3>
                 {!isSupabaseConfigured && !isWeb3FormsConfigured && (
-                  <span className="rounded-full border border-amber-500/25 bg-amber-500/10 px-2.5 py-0.5 font-mono text-[11px] text-amber-700">
+                  <span className="rounded-full border border-violet-500/25 bg-violet-500/10 px-2.5 py-0.5 font-mono text-[11px] text-violet-700">
                     Backend not configured
                   </span>
                 )}
@@ -138,7 +138,7 @@ export function Contact() {
                 <div>
                   <label
                     htmlFor="contact-name"
-                    className="mb-1.5 block text-xs font-medium text-stone-700"
+                    className="mb-1.5 block text-xs font-medium text-slate-700"
                   >
                     Name
                   </label>
@@ -149,14 +149,14 @@ export function Contact() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your name"
-                    className="w-full rounded-lg border border-stone-200 bg-stone-100/80 px-3.5 py-2.5 text-sm text-stone-900 placeholder-zinc-500 outline-none transition-colors focus:border-amber-500/60"
+                    className="w-full rounded-lg border border-slate-200 bg-slate-100/80 px-3.5 py-2.5 text-sm text-slate-900 placeholder-zinc-500 outline-none transition-colors focus:border-violet-500/60"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="contact-email"
-                    className="mb-1.5 block text-xs font-medium text-stone-700"
+                    className="mb-1.5 block text-xs font-medium text-slate-700"
                   >
                     Email
                   </label>
@@ -167,14 +167,14 @@ export function Contact() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full rounded-lg border border-stone-200 bg-stone-100/80 px-3.5 py-2.5 text-sm text-stone-900 placeholder-zinc-500 outline-none transition-colors focus:border-amber-500/60"
+                    className="w-full rounded-lg border border-slate-200 bg-slate-100/80 px-3.5 py-2.5 text-sm text-slate-900 placeholder-zinc-500 outline-none transition-colors focus:border-violet-500/60"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="contact-message"
-                    className="mb-1.5 block text-xs font-medium text-stone-700"
+                    className="mb-1.5 block text-xs font-medium text-slate-700"
                   >
                     Message
                   </label>
@@ -185,7 +185,7 @@ export function Contact() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="Tell me about your internship role, project, or question..."
-                    className="w-full resize-none rounded-lg border border-stone-200 bg-stone-100/80 px-3.5 py-2.5 text-sm text-stone-900 placeholder-zinc-500 outline-none transition-colors focus:border-amber-500/60"
+                    className="w-full resize-none rounded-lg border border-slate-200 bg-slate-100/80 px-3.5 py-2.5 text-sm text-slate-900 placeholder-zinc-500 outline-none transition-colors focus:border-violet-500/60"
                   />
                 </div>
               </div>
@@ -203,7 +203,7 @@ export function Contact() {
               {status === 'error' && (
                 <div
                   role="alert"
-                  className="mt-4 flex items-center gap-2 rounded-lg border border-rose-500/30 bg-rose-500/10 px-3.5 py-2.5 text-xs text-rose-700"
+                  className="mt-4 flex items-center gap-2 rounded-lg border border-pink-500/30 bg-pink-500/10 px-3.5 py-2.5 text-xs text-pink-700"
                 >
                   <AlertCircle className="h-4 w-4 shrink-0" />
                   <span>{feedback}</span>
@@ -213,7 +213,7 @@ export function Contact() {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-amber-600 to-orange-600 px-5 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
+                className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-violet-600 to-fuchsia-600 px-5 py-2.5 text-sm font-medium text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === 'loading' ? (
                   <>
