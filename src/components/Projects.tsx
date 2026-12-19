@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ExternalLink, Sparkles } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
 import { PROJECTS, type ProjectItem } from '../data/portfolioData';
+import { TiltCard } from './TiltCard';
 
 const CATEGORIES: Array<'All' | ProjectItem['category']> = [
   'All',
@@ -59,7 +60,7 @@ export function Projects() {
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {filteredProjects.map((project) => (
-            <article
+            <TiltCard
               key={project.id}
               className="glass-panel glass-panel-hover flex flex-col justify-between rounded-2xl p-6"
             >
@@ -131,7 +132,7 @@ export function Projects() {
                   </div>
                 )}
               </div>
-            </article>
+            </TiltCard>
           ))}
         </div>
       </div>

@@ -1,5 +1,6 @@
 import { Bug, Code, Cpu, Layers } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../data/portfolioData';
+import { TiltCard } from './TiltCard';
 
 const CATEGORY_ICONS: Record<string, typeof Cpu> = {
   hardware: Cpu,
@@ -29,7 +30,7 @@ export function Skills() {
           {SKILL_CATEGORIES.map((category) => {
             const Icon = CATEGORY_ICONS[category.id] ?? Code;
             return (
-              <div
+              <TiltCard
                 key={category.id}
                 className="glass-panel glass-panel-hover rounded-2xl p-6"
               >
@@ -55,7 +56,7 @@ export function Skills() {
                     </span>
                   ))}
                 </div>
-              </div>
+              </TiltCard>
             );
           })}
         </div>

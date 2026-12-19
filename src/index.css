@@ -74,6 +74,20 @@
   animation: float-slow 8s ease-in-out infinite;
 }
 
+@keyframes orbit-3d {
+  0% {
+    transform: rotateX(65deg) rotateY(0deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(65deg) rotateY(360deg) rotateZ(360deg);
+  }
+}
+
+.orbit-3d {
+  transform-style: preserve-3d;
+  animation: orbit-3d 18s linear infinite;
+}
+
 .glass-panel {
   background: rgba(255, 255, 255, 0.78);
   backdrop-filter: blur(12px);

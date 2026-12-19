@@ -1,6 +1,7 @@
 import { ArrowRight, Cpu, Mail, MapPin, Terminal } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import { TiltCard } from './TiltCard';
 
 export function Hero() {
   return (
@@ -86,9 +87,13 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Right Column: Profile & Developer Console Visual */}
-        <div className="lg:col-span-5">
-          <div className="glass-panel relative overflow-hidden rounded-2xl p-5 shadow-2xl shadow-black/50">
+        {/* Right Column: 3D Profile & Developer Console Visual */}
+        <div className="relative lg:col-span-5" style={{ perspective: '1200px' }}>
+          <div
+            aria-hidden="true"
+            className="orbit-3d pointer-events-none absolute -top-10 -right-10 h-44 w-44 rounded-full border border-orange-500/25"
+          />
+          <TiltCard className="glass-panel relative overflow-hidden rounded-2xl p-5 shadow-2xl shadow-stone-900/10">
             <div className="mb-4 flex items-center justify-between border-b border-stone-200 pb-3">
               <div className="flex items-center gap-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
@@ -161,7 +166,7 @@ export function Hero() {
                 </span>
               </div>
             </div>
-          </div>
+          </TiltCard>
         </div>
       </div>
     </section>

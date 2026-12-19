@@ -1,5 +1,6 @@
 import { Cpu, Code2, Wrench } from 'lucide-react';
 import { ABOUT_HIGHLIGHTS, PERSONAL_INFO } from '../data/portfolioData';
+import { TiltCard } from './TiltCard';
 
 const ICONS = [Cpu, Code2, Wrench];
 
@@ -26,7 +27,7 @@ export function About() {
           {ABOUT_HIGHLIGHTS.map((item, idx) => {
             const Icon = ICONS[idx % ICONS.length];
             return (
-              <div
+              <TiltCard
                 key={item.title}
                 className="glass-panel glass-panel-hover rounded-2xl p-6"
               >
@@ -37,7 +38,7 @@ export function About() {
                 <p className="mt-2 text-sm leading-relaxed text-stone-600">
                   {item.description}
                 </p>
-              </div>
+              </TiltCard>
             );
           })}
         </div>
