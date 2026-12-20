@@ -115,6 +115,59 @@
     radial-gradient(ellipse at 85% 40%, rgba(48, 34, 86, 0.2), transparent 42rem);
 }
 
+.floating-tech-symbols {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.floating-tech-symbol {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid rgba(167, 139, 250, 0.14);
+  border-radius: 0.75rem;
+  background: rgba(18, 16, 27, 0.38);
+  color: rgba(196, 164, 255, 0.48);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  backdrop-filter: blur(3px);
+  animation: float-tech-symbol 10s ease-in-out infinite;
+}
+
+@keyframes float-tech-symbol {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(8px, -18px, 0) rotate(4deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .floating-tech-symbol:nth-child(n + 5) {
+    display: none;
+  }
+
+  .floating-tech-symbol {
+    padding: 0.4rem 0.55rem;
+    font-size: 0.62rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-tech-symbol {
+    animation: none;
+  }
+}
+
 .panther-theme .text-slate-900 {
   color: #f5f2fb;
 }
