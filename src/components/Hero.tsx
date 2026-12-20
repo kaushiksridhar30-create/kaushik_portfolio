@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-violet-300/50 bg-[#9178E5] py-20 text-slate-900 sm:py-28 lg:py-32"
+      className="relative overflow-hidden border-b border-violet-300/50 bg-transparent py-20 text-slate-900 sm:py-28 lg:py-32"
     >
       {/* Atmospheric magenta & violet radial glows */}
       <div
@@ -35,7 +35,7 @@ export function Hero() {
 
           <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.35rem] lg:leading-[1.1]">
             Building Intelligent Systems at the Intersection of{' '}
-            <span className="bg-gradient-to-r from-fuchsia-600 via-violet-700 to-indigo-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-fuchsia-400 via-violet-300 to-indigo-400 bg-clip-text text-transparent">
               IoT, Software &amp; AI
             </span>
             .
