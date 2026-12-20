@@ -137,6 +137,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'AI & Voice',
     technologies: ['Python', 'REST API', 'Gnani APIs', 'Docker'],
     githubUrl: 'https://github.com/kaushiksridhar30-create/BIKEBUDDY',
+    liveUrl: 'https://bikebuddy-n2a6.onrender.com',
     description:
       'Built a multilingual voice-first riding companion supporting Kannada, Hindi, English, and Hinglish with speech-to-text, text-to-speech, and safety telemetry.',
     highlights: [
@@ -152,6 +153,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Full-Stack Web',
     technologies: ['Next.js 14', 'TypeScript', 'REST API'],
     githubUrl: 'https://github.com/kaushiksridhar30-create/Event_Management_app',
+    liveUrl: 'https://event-management-app-c53k.onrender.com',
     description:
       'Developed a campus tech event platform supporting event browsing, QR-based registration confirmations, and organizer check-ins.',
     highlights: [
@@ -166,11 +168,27 @@ export const PROJECTS: ProjectItem[] = [
     category: 'AI & Voice',
     technologies: ['Python', 'MCP Server', 'Web Demo'],
     githubUrl: 'https://github.com/kaushiksridhar30-create/Farmhelper_with_alexa',
+    liveUrl: 'https://farmhelper-with-alexa.onrender.com',
     description:
       'Developed a Python MCP server containing five tools for crop disease diagnosis, irrigation advice using live weather, mandi prices, crop calendars, and leaf-image analysis.',
     highlights: [
       'Created a simulated Alexa+ voice web application',
       'Submitted to the Amazon Developer Hackathon',
+    ],
+  },
+  {
+    id: 'task-manager',
+    title: 'Task Manager',
+    subtitle: 'Web-Based Task Tracking',
+    category: 'Full-Stack Web',
+    technologies: ['JavaScript', 'HTML', 'CSS', 'Backend', 'Database'],
+    githubUrl: 'https://github.com/kaushiksridhar30-create/TASK_MANAGER',
+    liveUrl: 'https://task-manager-r7x6.onrender.com',
+    description:
+      'Built a web-based task management workflow with a connected frontend, backend, and database.',
+    highlights: [
+      'Create and manage tasks through a complete browser-based workflow',
+      'Persistent task data backed by the application database',
     ],
   },
   {
