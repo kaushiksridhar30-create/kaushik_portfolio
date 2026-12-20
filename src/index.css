@@ -7,8 +7,8 @@
 
 @layer base {
   html {
-    background-color: #9178e5;
-    color: #0f172a;
+    background-color: #08070d;
+    color: #f5f2fb;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
   }
@@ -18,14 +18,14 @@
     width: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #9178e5;
+    background: #08070d;
   }
   ::-webkit-scrollbar-thumb {
-    background: #c4b5fd;
+    background: #6d4ba8;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #a78bfa;
+    background: #a985f4;
   }
 
   /* Tactile click/press feedback for all interactive elements */
@@ -89,11 +89,11 @@
 }
 
 .glass-panel {
-  background: rgba(255, 255, 255, 0.78);
+  background: rgba(18, 16, 27, 0.82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(139, 92, 246, 0.18);
-  box-shadow: 0 4px 24px -4px rgba(91, 33, 182, 0.06);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  box-shadow: 0 4px 28px -8px rgba(116, 74, 190, 0.24);
 }
 
 .glass-panel-hover {
@@ -101,8 +101,96 @@
 }
 
 .glass-panel-hover:hover {
-  border-color: rgba(139, 92, 246, 0.48);
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 12px 30px -6px rgba(139, 92, 246, 0.16);
+  border-color: rgba(167, 139, 250, 0.55);
+  background: rgba(25, 21, 37, 0.96);
+  box-shadow: 0 12px 32px -8px rgba(139, 92, 246, 0.32);
   transform: translateY(-2px);
+}
+
+.panther-theme {
+  color: #f5f2fb;
+  background-color: #08070d;
+  background-image:
+    radial-gradient(ellipse at 18% 8%, rgba(87, 47, 150, 0.24), transparent 36rem),
+    radial-gradient(ellipse at 85% 40%, rgba(48, 34, 86, 0.2), transparent 42rem);
+}
+
+.panther-theme .text-slate-900 {
+  color: #f5f2fb;
+}
+
+.panther-theme .text-slate-800 {
+  color: #e8e2f2;
+}
+
+.panther-theme .text-slate-700 {
+  color: #d3ccdf;
+}
+
+.panther-theme .text-slate-600 {
+  color: #b1a9c1;
+}
+
+.panther-theme .text-slate-500 {
+  color: #948ba6;
+}
+
+.panther-theme .text-violet-600,
+.panther-theme .text-violet-700 {
+  color: #c4a4ff;
+}
+
+.panther-theme .text-fuchsia-600,
+.panther-theme .text-fuchsia-700 {
+  color: #e2a2ff;
+}
+
+.panther-theme .text-emerald-700 {
+  color: #7de2b2;
+}
+
+.panther-theme .text-pink-700 {
+  color: #ff9db7;
+}
+
+.panther-theme .bg-slate-900 {
+  background-color: #7651be;
+}
+
+.panther-theme .bg-violet-600 {
+  background-color: #8056d8;
+}
+
+.panther-theme .bg-slate-100,
+.panther-theme .bg-slate-100\/80,
+.panther-theme .bg-slate-200,
+.panther-theme [class~="bg-white/60"],
+.panther-theme [class~="bg-white/70"],
+.panther-theme [class~="bg-white/80"] {
+  background-color: rgba(19, 17, 28, 0.86);
+}
+
+.panther-theme .border-slate-200,
+.panther-theme .border-slate-200\/80 {
+  border-color: rgba(190, 176, 220, 0.2);
+}
+
+.panther-theme .border-violet-200\/60,
+.panther-theme .border-violet-200\/70,
+.panther-theme .border-violet-300\/40,
+.panther-theme .border-violet-300\/50 {
+  border-color: rgba(167, 139, 250, 0.28);
+}
+
+.panther-theme .before\:bg-slate-200::before {
+  background-color: rgba(167, 139, 250, 0.32);
+}
+
+.panther-theme [class~="hover:bg-white"]:hover,
+.panther-theme [class~="hover:bg-slate-100"]:hover {
+  background-color: #211b2c;
+}
+
+.panther-theme [class~="hover:text-slate-900"]:hover {
+  color: #f5f2fb;
 }

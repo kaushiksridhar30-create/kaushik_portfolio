@@ -11,7 +11,7 @@ import { Reveal } from './components/Reveal';
 
 export function App() {
   return (
-    <div className="min-h-screen bg-[#9178E5] text-slate-900">
+    <div className="panther-theme min-h-screen text-slate-100">
       <Navbar />
       <main>
         <Hero />
