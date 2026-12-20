@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850">
+  <rect width="1200" height="850" fill="#fff"/>
+  <rect x="30" y="30" width="1140" height="790" fill="#fff" stroke="#d8e0eb" stroke-width="8"/>
+  <text x="90" y="120" fill="#20242a" font-family="Arial" font-size="36" font-weight="700">Cisco Networking Academy</text>
+  <text x="600" y="300" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="36">This certificate is awarded to</text>
+  <text x="600" y="390" text-anchor="middle" fill="#0878bd" font-family="Arial" font-size="62" font-weight="700">Kaushik Sridhar</text>
+  <text x="600" y="500" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="34">for successfully completing</text>
+  <text x="600" y="580" text-anchor="middle" fill="#0878bd" font-family="Arial" font-size="52" font-weight="700">Python Essentials 1</text>
+  <text x="600" y="700" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="30">August 3, 2026</text>
+</svg>

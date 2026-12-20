@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850">
+  <rect width="1200" height="850" fill="#fff"/>
+  <rect x="30" y="30" width="1140" height="790" fill="#fffdf8" stroke="#d5aa73" stroke-width="14"/>
+  <rect x="55" y="55" width="1090" height="740" fill="none" stroke="#d5aa73" stroke-width="3"/>
+  <text x="600" y="220" text-anchor="middle" fill="#42206b" font-family="Georgia" font-size="62" font-weight="700">CERTIFICATE</text>
+  <text x="600" y="300" text-anchor="middle" fill="#42206b" font-family="Georgia" font-size="48" font-weight="700">OF COMPLETION</text>
+  <text x="600" y="430" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="34">This certificate is proudly presented to</text>
+  <text x="600" y="520" text-anchor="middle" fill="#20242a" font-family="Georgia" font-size="58" font-weight="700">KAUSHIK S</text>
+  <text x="600" y="610" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="34">Tutedude UI/UX Course</text>
+  <text x="600" y="700" text-anchor="middle" fill="#667085" font-family="Arial" font-size="28">July 26, 2026</text>
+</svg>

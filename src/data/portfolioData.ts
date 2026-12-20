@@ -37,6 +37,8 @@ export interface CertificationItem {
   id: string;
   title: string;
   issuer?: string;
+  image: string;
+  date?: string;
 }
 
 export const PERSONAL_INFO = {
@@ -260,17 +262,42 @@ export const CERTIFICATIONS: CertificationItem[] = [
     id: 'infosys-iot',
     title: 'IoT & Electronics',
     issuer: 'Infosys Springboard',
+    image: '/certificates/iot-cert.svg',
+    date: 'January 26, 2026',
   },
   {
-    id: 'basic-electronics',
-    title: 'Basic Electronics & Programming',
+    id: 'oracle-database',
+    title: 'Database Foundations',
+    issuer: 'Oracle Academy',
+    image: '/certificates/database.svg',
+    date: 'July 15, 2026',
   },
   {
     id: 'frontend-web',
     title: 'Front-End Web Developer',
+    issuer: 'Infosys Springboard',
+    image: '/certificates/webdev.svg',
+    date: 'February 1, 2026',
   },
   {
     id: 'n8n-genai',
     title: 'n8n Generative AI Course',
+    issuer: 'Udemy',
+    image: '/certificates/n8n.svg',
+    date: 'September 20, 2026',
+  },
+  {
+    id: 'python-essential',
+    title: 'Python Essentials 1',
+    issuer: 'Cisco Networking Academy',
+    image: '/certificates/python.svg',
+    date: 'August 3, 2026',
+  },
+  {
+    id: 'uiux',
+    title: 'UI/UX Completion',
+    issuer: 'Tutedude',
+    image: '/certificates/uiux.svg',
+    date: 'July 26, 2026',
   },
 ];

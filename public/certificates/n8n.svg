@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850">
+  <rect width="1200" height="850" fill="#fff"/>
+  <circle cx="110" cy="110" r="38" fill="#a435f0"/>
+  <text x="170" y="125" fill="#20242a" font-family="Arial" font-size="68" font-weight="700">udemy</text>
+  <text x="110" y="310" fill="#667085" font-family="Arial" font-size="32" font-weight="700">CERTIFICATE OF COMPLETION</text>
+  <text x="110" y="400" fill="#20242a" font-family="Arial" font-size="66" font-weight="700">n8n: AI Agents &amp; Automation</text>
+  <text x="110" y="475" fill="#20242a" font-family="Arial" font-size="66" font-weight="700">for Absolute Beginners</text>
+  <text x="110" y="650" fill="#20242a" font-family="Arial" font-size="54" font-weight="700">Kaushik Sridhar</text>
+  <text x="110" y="710" fill="#667085" font-family="Arial" font-size="28">September 20, 2026</text>
+</svg>

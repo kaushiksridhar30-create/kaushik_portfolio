@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850">
+  <rect width="1200" height="850" fill="#f7f8fa"/>
+  <rect x="35" y="35" width="1130" height="780" fill="#fff"/>
+  <path d="M35 35h1130v170H35z" fill="#c74634"/>
+  <text x="95" y="120" fill="#fff" font-family="Arial" font-size="54" font-weight="700">ORACLE ACADEMY</text>
+  <text x="600" y="390" text-anchor="middle" fill="#c74634" font-family="Georgia" font-size="62">Award of Completion</text>
+  <text x="600" y="475" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="38">Database Foundations</text>
+  <text x="600" y="545" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="30">Presented to</text>
+  <text x="600" y="620" text-anchor="middle" fill="#20242a" font-family="Arial" font-size="48" font-weight="700">KAUSHIK S</text>
+  <text x="600" y="735" text-anchor="middle" fill="#667085" font-family="Arial" font-size="28">July 15, 2026</text>
+</svg>
